@@ -56,7 +56,7 @@ domain,intelx.io,https://intelx.io/?s=%s
 ethereum,intelx.io,https://intelx.io/?s=%s
 string,web.archive.org,https://web.archive.org/web/20230000000000*/%s
 domain,web.archive.org,https://web.archive.org/web/20230000000000*/%s
-string,usersearch.org,https://usersearch.org/results_advanced.php?URL_username=%s
+string,UserSearch manual,https://usersearch.com/
 domain,namechk.com,https://namechk.com/namechk-plugin-search-results/?n=%s
 string,checkusernames.com,https://checkusernames.com/?username=%s
 string,tiktok.com,https://www.tiktok.com/search?lang=en&q=%s
