@@ -18,6 +18,10 @@ the file `urlgen.csv` is where all providers are added/configured. a simple exam
 - **searchstring:** the url used to construct a search query - noting the use of `%s` or `%b64` as search values (use the latter when base64 encoding is required)
 - **category:** corresponding category. new categories require definition within `categoryColors` of `script.js`
 
+### Manual provider
+
+[UserSearch.com](https://usersearch.com/) opens the homepage for manual username, email and phone research; enter the query on the site. It brings public and premium data into one platform. Some username searches need no account; full access requires an account, and premium data is paid.
+
 ## contributing
 
 contributions are welcome.
